@@ -1,0 +1,186 @@
+:root{
+  --bg: #0f1724;
+  --card: #0b1220;
+  --surface: #ffffff;
+  --muted: #94a3b8;
+  --accent: linear-gradient(90deg,#06b6d4,#6366f1);
+  --glass: rgba(255,255,255,0.04);
+  --success: #10b981;
+  --danger: #f43f5e;
+  --shadow-1: 0 8px 30px rgba(2,6,23,0.45);
+  --shadow-soft: 0 6px 20px rgba(2,6,23,0.12);
+  --radius: 12px;
+  --ui-font: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family: var(--ui-font);
+  background: linear-gradient(180deg,#f5f9ff 0%, #eef6ff 100%);
+  color: #032a3a;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:36px 20px;
+}
+
+/* App layout */
+.app{
+  width:min(780px, 96%);
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  align-items:center;
+}
+
+/* Hero */
+.hero{
+  text-align:center;
+}
+.title{
+  font-size:clamp(1.25rem, 2.6vw, 1.75rem);
+  margin:0 0 6px;
+  letter-spacing:-0.02em;
+}
+.subtitle{
+  margin:0;
+  color:var(--muted);
+  font-size:0.95rem;
+}
+
+/* Card containing counter */
+.card{
+  width:100%;
+  background: linear-gradient(180deg, rgba(255,255,255,1), rgba(250,250,255,1));
+  border-radius:var(--radius);
+  padding:20px;
+  box-shadow: var(--shadow-soft);
+  display:flex;
+  gap:18px;
+  align-items:center;
+  justify-content:space-between;
+  border: 1px solid rgba(3,7,18,0.04);
+}
+
+/* Count area */
+.count-area{ display:flex; flex-direction:column; gap:10px; min-width:200px; }
+.count-label{ color:var(--muted); font-weight:700; font-size:0.85rem; }
+
+/* Count bubble */
+.count-bubble{
+  width:160px;
+  height:90px;
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(180deg,#f8fafc,#ffffff);
+  box-shadow: 0 10px 30px rgba(7,18,30,0.06);
+  transition: transform 280ms cubic-bezier(.2,.9,.2,1), box-shadow 280ms ease, background 280ms ease;
+  position:relative;
+  overflow:visible;
+}
+.count-bubble--alert{ transform: translateY(-6px) scale(1.02); box-shadow: var(--shadow-1); }
+
+/* number styling */
+.count-number{
+  font-size:2.4rem;
+  font-weight:800;
+  letter-spacing:-0.02em;
+  display:inline-block;
+  transform-origin:center;
+  transition: transform 240ms cubic-bezier(.2,.9,.2,1);
+}
+/* small scale pop animation when value changes */
+.count-bubble .count-number[data-value]{
+  animation: none;
+}
+
+/* message flag */
+.message .flag{
+  display:inline-block;
+  margin-top:4px;
+  padding:6px 10px;
+  border-radius:999px;
+  font-weight:700;
+  font-size:0.85rem;
+  color:white;
+  background:var(--danger);
+  box-shadow: 0 8px 24px rgba(244,63,94,0.12);
+  transform-origin:center;
+  transition: transform 280ms ease, opacity 280ms ease;
+}
+.flag--low{ background: var(--danger) }
+.flag--high{ background: var(--success); box-shadow: 0 8px 24px rgba(16,185,129,0.12); }
+
+/* Controls */
+.controls{ display:flex; gap:12px; align-items:center; }
+.btn{
+  appearance:none;
+  border:0;
+  cursor:pointer;
+  padding:12px 18px;
+  border-radius:10px;
+  font-weight:800;
+  font-size:1rem;
+  min-width:64px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 200ms ease;
+  user-select:none;
+}
+.btn:active{ transform: translateY(1px) scale(0.995) }
+
+/* primary + and ghost - */
+.btn-primary{
+  background: linear-gradient(90deg,#06b6d4,#6366f1);
+  color:white;
+  box-shadow: 0 10px 30px rgba(99,102,241,0.12);
+}
+.btn-ghost{
+  background: linear-gradient(180deg,#ffffff,#f8fafc);
+  color:#052f3a;
+  border:1px solid rgba(3,7,18,0.06);
+  box-shadow: 0 6px 20px rgba(2,6,23,0.06);
+}
+/* reset */
+.btn-reset{
+  background: transparent;
+  color: #05323f;
+  border: 1px dashed rgba(3,7,18,0.06);
+  padding:10px 14px;
+  font-weight:700;
+}
+
+/* focus states for accessibility */
+.btn:focus-visible{
+  outline: 3px solid rgba(99,102,241,0.16);
+  outline-offset:4px;
+  border-radius:8px;
+}
+
+/* small screens */
+@media (max-width:600px){
+  .card{ flex-direction:column; align-items:stretch; gap:12px; padding:16px; }
+  .count-bubble{ width:100%; height:86px; }
+  .controls{ justify-content:center; width:100%; padding-top:4px; }
+}
+
+/* subtle value-change animation: animate via JS by toggling this class */
+.pop {
+  animation: pop 320ms cubic-bezier(.2,.9,.2,1);
+}
+@keyframes pop {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.08); }
+  70% { transform: scale(0.98); }
+  100% { transform: scale(1); }
+}
+
+/* small footer */
+.meta{ color:var(--muted); font-size:0.9rem; text-align:center; margin-top:-4px; }

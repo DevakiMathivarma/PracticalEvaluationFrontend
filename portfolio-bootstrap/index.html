@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Bootstrap 3-col with Scroll Animations (Expanded)</title>
+
+  <!-- Bootstrap CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Your custom styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="py-5 bg-light text-center">
+    <div class="container">
+      <h1 class="display-6 mb-2">My Portfolio</h1>
+      <p class="lead mb-0">Selected projects — responsive grid and scroll-triggered animations</p>
+    </div>
+  </header>
+
+  <main class="py-6">
+    <section id="portfolio" class="container mt-5">
+      <div class="row g-4 align-items-stretch">
+
+        <!-- Row 1 -->
+        <div class="col-lg-4 col-md-6" data-anim-index="0">
+          <article class="pf-card h-100">
+            <div class="pf-media" aria-hidden="true"><img src="https://picsum.photos/800/500?random=1" alt="Project 1" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">Project Aurora</h3>
+              <p class="pf-desc">A responsive web app for events with real-time scheduling and integrated maps.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">React</li><li class="list-inline-item">Node.js</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Code</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-anim-index="1">
+          <article class="pf-card h-100">
+            <div class="pf-media"><img src="https://picsum.photos/800/500?random=2" alt="Project 2" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">ShopFlow</h3>
+              <p class="pf-desc">E-commerce prototype with smooth product flows and a secure checkout.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">Vue</li><li class="list-inline-item">Stripe</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Case Study</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-anim-index="2">
+          <article class="pf-card h-100">
+            <div class="pf-media"><img src="https://picsum.photos/800/500?random=3" alt="Project 3" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">Insightly</h3>
+              <p class="pf-desc">Dashboard & analytics platform with charts and exports for teams.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">Django</li><li class="list-inline-item">Postgres</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Demo</a></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="col-lg-4 col-md-6" data-anim-index="3">
+          <article class="pf-card h-100">
+            <div class="pf-media"><img src="https://picsum.photos/800/500?random=4" alt="Project 4" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">TravelNest</h3>
+              <p class="pf-desc">A travel booking frontend with interactive filters and saved itineraries.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">Next.js</li><li class="list-inline-item">API</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Case Study</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-anim-index="4">
+          <article class="pf-card h-100">
+            <div class="pf-media"><img src="https://picsum.photos/800/500?random=5" alt="Project 5" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">FitTrack</h3>
+              <p class="pf-desc">Health & activity tracker with goal-setting and social sharing.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">React Native</li><li class="list-inline-item">Firebase</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Prototype</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-anim-index="5">
+          <article class="pf-card h-100">
+            <div class="pf-media"><img src="https://picsum.photos/800/500?random=6" alt="Project 6" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">Learnly</h3>
+              <p class="pf-desc">Educational platform with courses, quizzes and progress metrics.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">Laravel</li><li class="list-inline-item">Vue</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Slides</a></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="col-lg-4 col-md-6" data-anim-index="6">
+          <article class="pf-card h-100">
+            <div class="pf-media"><img src="https://picsum.photos/800/500?random=7" alt="Project 7" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">MapMate</h3>
+              <p class="pf-desc">Geospatial visualizer for plotting routes and POIs with filters.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">Leaflet</li><li class="list-inline-item">D3</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Details</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-anim-index="7">
+          <article class="pf-card h-100">
+            <div class="pf-media"><img src="https://picsum.photos/800/500?random=8" alt="Project 8" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">ChatWave</h3>
+              <p class="pf-desc">Realtime chat UI with rooms, typing indicators and message reactions.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">Socket.io</li><li class="list-inline-item">Node</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Demo</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-anim-index="8">
+          <article class="pf-card h-100">
+            <div class="pf-media"><img src="https://picsum.photos/800/500?random=9" alt="Project 9" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">Evently</h3>
+              <p class="pf-desc">Ticketing UX with dynamic seat selection and PDF tickets.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">React</li><li class="list-inline-item">Stripe</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Case Study</a></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Row 4 -->
+        <div class="col-lg-4 col-md-6" data-anim-index="9">
+          <article class="pf-card h-100">
+            <div class="pf-media"><img src="https://picsum.photos/800/500?random=10" alt="Project 10" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">GreenCart</h3>
+              <p class="pf-desc">Sustainable grocery app with local vendor discovery and subscriptions.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">React</li><li class="list-inline-item">GraphQL</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Repo</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-anim-index="10">
+          <article class="pf-card h-100">
+            <div class="pf-media"><img src="https://picsum.photos/800/500?random=11" alt="Project 11" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">InvoicePro</h3>
+              <p class="pf-desc">Billing and invoicing app with PDF export and recurring billing.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">Rails</li><li class="list-inline-item">Postgres</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Docs</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-anim-index="11">
+          <article class="pf-card h-100">
+            <div class="pf-media"><img src="https://picsum.photos/800/500?random=12" alt="Project 12" /></div>
+            <div class="pf-body p-3">
+              <h3 class="pf-title">SecureAuth</h3>
+              <p class="pf-desc">Authentication microservice with MFA and audit logs for enterprise apps.</p>
+              <ul class="pf-tags list-inline mb-3"><li class="list-inline-item">Go</li><li class="list-inline-item">OAuth2</li></ul>
+              <div class="d-flex gap-2"><a href="#" class="btn btn-primary btn-sm">View</a><a href="#" class="btn btn-outline-secondary btn-sm">Contact</a></div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-5 text-center text-muted">
+    <div class="container">© Your Name — Portfolio Demo</div>
+  </footer>
+
+  <!-- Bootstrap JS bundle (popper included) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Your custom script -->
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+:root{
+  --bg: linear-gradient(135deg,#4f46e5,#06b6d4);
+  --card-bg: rgba(255,255,255,0.1);
+  --text: #fff;
+  --shadow: 0 12px 30px rgba(0,0,0,0.2);
+  --radius: 12px;
+}
+
+*{box-sizing:border-box; margin:0; padding:0}
+html,body,#root{height:100%}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  background: var(--bg);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* app container */
+.app{
+  text-align:center;
+  width:min(480px,95%);
+}
+.title{
+  margin-bottom:20px;
+  font-size:1.8rem;
+  letter-spacing:-0.01em;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+
+/* spinner */
+/* full-screen spinner wrapper */
+.spinner {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent; /* keep background clean */
+  z-index: 9999;
+}
+
+/* loader circle */
+.loader {
+  width: 100px;
+  height: 100px;
+  border: 8px solid rgba(255,255,255,0.2);
+  border-top: 8px solid #fff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  position: relative;
+}
+
+/* inner pulse circle */
+.loader::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* animations */
+@keyframes spin {
+  0% { transform: rotate(0deg) }
+  100% { transform: rotate(360deg) }
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.2); opacity: 0.3; }
+}
+
+/* user list */
+.user-list{
+  list-style:none;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  animation: fadeIn 600ms ease;
+}
+.user-card{
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  padding:12px 16px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-weight:600;
+  letter-spacing:0.01em;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.user-card:hover{
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 16px 36px rgba(0,0,0,0.3);
+}
+
+@keyframes fadeIn {
+  from {opacity:0; transform:translateY(10px)}
+  to {opacity:1; transform:translateY(0)}
+}
